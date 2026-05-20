@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "L-ADE-CSA: Controlled Semantic Admission in LLM-Assisted Expensive Optimization"
+authors:
+  - family-names: "Pan"
+    given-names: "Jeng-Shyang"
+  - family-names: "Duan"
+    given-names: "Peng-Yu"
+  - family-names: "Chen"
+    given-names: "Shyi-Ming"
+  - family-names: "Jiang"
+    given-names: "Tong-Bang"
+  - family-names: "Chu"
+    given-names: "Shu-Chuan"
+year: 2026
+license: MIT
